@@ -20,13 +20,14 @@ import (
 )
 
 var (
-	dataPath     = flag.String("datapath", "./data", "Path to your custom 'data' directory")
-	outputName   = flag.String("outputname", "dlc.dat", "Name of the generated dat file")
-	outputDir    = flag.String("outputdir", "./", "Directory to place all generated files")
-	datProfile   = flag.String("datprofile", "", "Path of config file used to assemble custom dats")
-	exportLists  = flag.String("exportlists", "", "Lists to be flattened and exported in plaintext format, separated by ',' comma")
-	shadowrocket = flag.Bool("shadowrocket", false, "Generate Shadowrocket compatible rules")
+	dataPath    = flag.String("datapath", "./data", "Path to your custom 'data' directory")
+	outputName  = flag.String("outputname", "dlc.dat", "Name of the generated dat file")
+	outputDir   = flag.String("outputdir", "./", "Directory to place all generated files")
+	datProfile  = flag.String("datprofile", "", "Path to the config file used to assemble custom dats")
+	exportLists = flag.String("exportlists", "", "Lists to be flattened and exported in plaintext format, separated by ',' comma")
 )
+
+var shadowrocket = flag.Bool("shadowrocket", false, "Generate Shadowrocket compatible rules")
 
 type Entry struct {
 	Type  string
